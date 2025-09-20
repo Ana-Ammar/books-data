@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Pather Panchali",
+    "author": "Bibhutibhushan Bandopadhyay",
+    "genre": "Novel",
+    "year": 1929,
+    "publisher": "Mitra & Ghosh",
+    "isRead": true,
+    "image": "https://example.com/images/pather-panchali.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Gora",
+    "author": "Rabindranath Tagore",
+    "genre": "Novel",
+    "year": 1910,
+    "publisher": "Visva-Bharati",
+    "isRead": false,
+    "image": "https://example.com/images/gora.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Chokher Bali",
+    "author": "Rabindranath Tagore",
+    "genre": "Novel",
+    "year": 1903,
+    "publisher": "Visva-Bharati",
+    "isRead": true,
+    "image": "https://example.com/images/chokher-bali.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Devdas",
+    "author": "Sarat Chandra Chattopadhyay",
+    "genre": "Romantic",
+    "year": 1917,
+    "publisher": "Mitra & Ghosh",
+    "isRead": false,
+    "image": "https://example.com/images/devdas.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Srikanta",
+    "author": "Sarat Chandra Chattopadhyay",
+    "genre": "Novel",
+    "year": 1917,
+    "publisher": "Mitra & Ghosh",
+    "isRead": true,
+    "image": "https://example.com/images/srikanta.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Aparajito",
+    "author": "Bibhutibhushan Bandopadhyay",
+    "genre": "Novel",
+    "year": 1931,
+    "publisher": "Mitra & Ghosh",
+    "isRead": false,
+    "image": "https://example.com/images/aparajito.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Titas Ekti Nadir Naam",
+    "author": "Adwaita Mallabarman",
+    "genre": "Novel",
+    "year": 1956,
+    "publisher": "Mitra & Ghosh",
+    "isRead": true,
+    "image": "https://example.com/images/titas.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Satkahan",
+    "author": "Selina Hossain",
+    "genre": "Novel",
+    "year": 1981,
+    "publisher": "AnyaPrakash",
+    "isRead": false,
+    "image": "https://example.com/images/satkahan.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Kabikahini",
+    "author": "Selina Hossain",
+    "genre": "Novel",
+    "year": 1980,
+    "publisher": "AnyaPrakash",
+    "isRead": true,
+    "image": "https://example.com/images/kabikahini.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Dukhini Dyuti",
+    "author": "Humayun Ahmed",
+    "genre": "Novel",
+    "year": 1990,
+    "publisher": "AnyaPrakash",
+    "isRead": false,
+    "image": "https://example.com/images/dukhini-dyuti.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Nondito Noroke",
+    "author": "Humayun Ahmed",
+    "genre": "Novel",
+    "year": 1972,
+    "publisher": "AnyaPrakash",
+    "isRead": true,
+    "image": "https://example.com/images/nondito-noroke.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Shonkhonil Karagar",
+    "author": "Humayun Ahmed",
+    "genre": "Drama",
+    "year": 1974,
+    "publisher": "AnyaPrakash",
+    "isRead": false,
+    "image": "https://example.com/images/shonkhonil-karagar.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Kaker Dim",
+    "author": "Selina Hossain",
+    "genre": "Short Stories",
+    "year": 1998,
+    "publisher": "AnyaPrakash",
+    "isRead": true,
+    "image": "https://example.com/images/kaker-dim.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Kishor Upanyas",
+    "author": "Selina Hossain",
+    "genre": "Young Adult",
+    "year": 1995,
+    "publisher": "AnyaPrakash",
+    "isRead": false,
+    "image": "https://example.com/images/kishor-upanyas.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Kobi",
+    "author": "Tarashankar Bandopadhyay",
+    "genre": "Novel",
+    "year": 1944,
+    "publisher": "Mitra & Ghosh",
+    "isRead": true,
+    "image": "https://example.com/images/kobi.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Gandebata",
+    "author": "Tarashankar Bandopadhyay",
+    "genre": "Novel",
+    "year": 1942,
+    "publisher": "Mitra & Ghosh",
+    "isRead": false,
+    "image": "https://example.com/images/gandebata.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Rudra Priya",
+    "author": "Selina Hossain",
+    "genre": "Novel",
+    "year": 1985,
+    "publisher": "AnyaPrakash",
+    "isRead": true,
+    "image": "https://example.com/images/rudra-priya.jpg"
+  },
+  {
+    "id": 18,
+    "title": "Madhyorate Ekdol Chor",
+    "author": "Humayun Ahmed",
+    "genre": "Mystery",
+    "year": 1996,
+    "publisher": "AnyaPrakash",
+    "isRead": false,
+    "image": "https://example.com/images/madhyorate-ekdol-chor.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Kakababu Samagra",
+    "author": "Sunil Gangopadhyay",
+    "genre": "Adventure",
+    "year": 1980,
+    "publisher": "Ananda",
+    "isRead": true,
+    "image": "https://example.com/images/kakababu-samagra.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Kakababu 2",
+    "author": "Sunil Gangopadhyay",
+    "genre": "Adventure",
+    "year": 1985,
+    "publisher": "Ananda",
+    "isRead": false,
+    "image": "https://example.com/images/kakababu-2.jpg"
+  }
+]
